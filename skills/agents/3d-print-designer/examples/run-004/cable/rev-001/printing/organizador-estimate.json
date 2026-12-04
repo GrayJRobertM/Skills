@@ -1,0 +1,28 @@
+{
+  "method": "geometric_approximation_not_sliced",
+  "part_filament_g": 5.040010646732454,
+  "support_g": 0,
+  "purge_g": 0,
+  "support_purge_source": "user_assumptions",
+  "total_g": 5.040010646732454,
+  "filament_length_m": 1.6898330115354847,
+  "time_hours": 0.1905245960206321,
+  "time_range_hours": [
+    0.09526229801031605,
+    0.3810491920412642
+  ],
+  "material_cost_mxn": 2.520005323366227,
+  "electricity_cost_mxn": 0.06858885456742755,
+  "total_cost_mxn": 2.5885941779336545,
+  "rectangular_packing_upper_bound": 33,
+  "assumptions": {
+    "density_g_cm3": 1.24,
+    "infill": 0.2,
+    "shell_mm": 1.2,
+    "effective_flow_mm3_s": 8,
+    "overhead_factor": 1.35,
+    "xy_margin_mm": 5,
+    "gap_mm": 5
+  },
+  "limits": "Sin rutas, aceleraciones, soportes ni cambios AMS calculados. Tiempo orientativo 0.5–2x, no intervalo estadístico. Costos excluyen mano de obra, fallas y depreciación. Verificar colisiones y soportes para acomodo."
+}

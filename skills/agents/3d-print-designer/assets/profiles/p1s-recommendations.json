@@ -1,0 +1,24 @@
+{
+  "printer": "Bambu Lab P1S",
+  "nominal_bed_mm": [
+    256,
+    256,
+    256
+  ],
+  "xy_margin_mm": 5,
+  "nozzle_mm": 0.4,
+  "layer_height_mm": 0.2,
+  "walls": 3,
+  "infill": 0.2,
+  "material": "PLA",
+  "ams": false,
+  "is_slicer_profile": false,
+  "requires_review": [
+    "material and loads",
+    "build plate exclusions",
+    "brim",
+    "support",
+    "bed adhesion",
+    "purge tower"
+  ]
+}

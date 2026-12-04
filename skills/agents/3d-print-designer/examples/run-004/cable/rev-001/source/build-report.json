@@ -1,0 +1,25 @@
+{
+  "engine": "cadquery",
+  "kind": "cable",
+  "parameters": {
+    "width": 60,
+    "depth": 16,
+    "height": 12,
+    "slots": 4,
+    "cable_diameter": 5,
+    "wall": 2
+  },
+  "parts": [
+    {
+      "name": "organizador",
+      "brep_valid": true,
+      "volume_mm3": 9989.481933207586,
+      "extents_mm": [
+        60.000000200000024,
+        16.001551055976943,
+        12.00000020000002
+      ]
+    }
+  ],
+  "notes": "Piezas exportadas individualmente en origen; no es una cama ni AMS configurado"
+}

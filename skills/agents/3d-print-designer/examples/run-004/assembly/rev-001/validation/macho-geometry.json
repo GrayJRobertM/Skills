@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "checks": {
+    "finite_coordinates": {
+      "status": "passed",
+      "critical": true,
+      "details": "Coordenadas finitas"
+    },
+    "watertight": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "boundary_edges": 0
+      }
+    },
+    "edge_manifold": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "nonmanifold_edges": 0
+      }
+    },
+    "vertex_manifold": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "invalid_vertex_links": 0
+      }
+    },
+    "winding_consistent": {
+      "status": "passed",
+      "critical": true,
+      "details": "Consistencia topológica de orientación"
+    },
+    "positive_component_volumes": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "signed_mm3": [
+          6061.467914772063
+        ]
+      }
+    },
+    "degenerate_faces": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "count": 0
+      }
+    },
+    "duplicate_faces": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "count": 0
+      }
+    },
+    "duplicate_vertices": {
+      "status": "passed",
+      "critical": false,
+      "details": {
+        "merged_for_analysis_only": 1288,
+        "note": "STL repite vértices por diseño; no es por sí solo un defecto"
+      }
+    },
+    "components": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    "bed_fit_current_orientation": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "extents_mm": [
+          24.0,
+          24.0,
+          16.0
+        ],
+        "usable_mm": [
+          256,
+          256,
+          256
+        ]
+      }
+    },
+    "plausible_scale": {
+      "status": "passed",
+      "critical": false,
+      "details": "Heurística: confirmar unidades y medida conocida"
+    },
+    "self_intersections": {
+      "status": "not_run",
+      "critical": true,
+      "details": "Se requiere un comprobador dedicado; manifold no descarta intersecciones"
+    },
+    "wall_thickness": {
+      "status": "not_run",
+      "critical": true,
+      "details": "Usa analyze_geometry --sample-thickness; muestreo no demuestra espesor mínimo global",
+      "target_mm": 0.8
+    }
+  },
+  "critical_failures": [],
+  "status": "requires_review",
+  "ready_to_print": false,
+  "vertices": 260,
+  "faces": 516,
+  "bounds_mm": [
+    [
+      -12.0,
+      -12.0,
+      0.0
+    ],
+    [
+      12.0,
+      12.0,
+      16.0
+    ]
+  ],
+  "extents_mm": [
+    24.0,
+    24.0,
+    16.0
+  ],
+  "volume_mm3": 6061.467914772063,
+  "surface_area_mm2": 2262.780823205793,
+  "limits": "Requiere revisar autointersecciones, espesores, orientación, tolerancias y laminado. No certifica resistencia."
+}

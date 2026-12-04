@@ -1,0 +1,633 @@
+{
+  "created_at": "2026-12-04T17:01:14.276269-06:00",
+  "skills": [
+    {
+      "name": "create-statusline",
+      "path": "skills/codex/.system/create-statusline",
+      "origin": "codex",
+      "source": "~/.codex/skills/.system/create-statusline",
+      "files": 4,
+      "bytes": 11544,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "imagegen",
+      "path": "skills/codex/.system/imagegen",
+      "origin": "codex",
+      "source": "~/.codex/skills/.system/imagegen",
+      "files": 12,
+      "bytes": 126829,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "openai-docs",
+      "path": "skills/codex/.system/openai-docs",
+      "origin": "codex",
+      "source": "~/.codex/skills/.system/openai-docs",
+      "files": 17,
+      "bytes": 89923,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "review-agent",
+      "path": "skills/codex/.system/review-agent",
+      "origin": "codex",
+      "source": "~/.codex/skills/.system/review-agent",
+      "files": 2,
+      "bytes": 2913,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "skill-creator",
+      "path": "skills/codex/.system/skill-creator",
+      "origin": "codex",
+      "source": "~/.codex/skills/.system/skill-creator",
+      "files": 9,
+      "bytes": 53322,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "skill-installer",
+      "path": "skills/codex/.system/skill-installer",
+      "origin": "codex",
+      "source": "~/.codex/skills/.system/skill-installer",
+      "files": 8,
+      "bytes": 32479,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "auditar-seguridad-proyectos",
+      "path": "skills/codex/auditar-seguridad-proyectos",
+      "origin": "codex",
+      "source": "~/.codex/skills/auditar-seguridad-proyectos",
+      "files": 2,
+      "bytes": 12942,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "freshkampo-design-system",
+      "path": "skills/codex/freshkampo-design-system",
+      "origin": "codex",
+      "source": "~/.codex/skills/freshkampo-design-system",
+      "files": 12,
+      "bytes": 388386,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "web-moderna-local",
+      "path": "skills/codex/web-moderna-local",
+      "origin": "codex",
+      "source": "~/.codex/skills/web-moderna-local",
+      "files": 18,
+      "bytes": 56237,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "3d-print-designer",
+      "path": "skills/agents/3d-print-designer",
+      "origin": "agents",
+      "source": "~/.agents/skills/3d-print-designer",
+      "files": 251,
+      "bytes": 8399572,
+      "note": "Instalada localmente."
+    },
+    {
+      "name": "visualize",
+      "path": "skills/plugins/openai-bundled/visualize/1.0.114/skills/visualize",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-bundled/visualize/1.0.114/skills/visualize",
+      "files": 44,
+      "bytes": 3968379,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "outlook-calendar",
+      "path": "skills/plugins/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar",
+      "files": 8,
+      "bytes": 34117,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "outlook-calendar-daily-brief",
+      "path": "skills/plugins/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-daily-brief",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-daily-brief",
+      "files": 2,
+      "bytes": 4964,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "outlook-calendar-free-up-time",
+      "path": "skills/plugins/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-free-up-time",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-free-up-time",
+      "files": 2,
+      "bytes": 3127,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "outlook-calendar-group-scheduler",
+      "path": "skills/plugins/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-group-scheduler",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-group-scheduler",
+      "files": 2,
+      "bytes": 3830,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "outlook-calendar-meeting-prep",
+      "path": "skills/plugins/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-meeting-prep",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-meeting-prep",
+      "files": 2,
+      "bytes": 3920,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "outlook-calendar-shared-calendars",
+      "path": "skills/plugins/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-shared-calendars",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/outlook-calendar/11c74d6b/skills/outlook-calendar-shared-calendars",
+      "files": 2,
+      "bytes": 3175,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "teams",
+      "path": "skills/plugins/openai-curated/teams/11c74d6b/skills/teams",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/teams/11c74d6b/skills/teams",
+      "files": 4,
+      "bytes": 10509,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "teams-channel-summarization",
+      "path": "skills/plugins/openai-curated/teams/11c74d6b/skills/teams-channel-summarization",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/teams/11c74d6b/skills/teams-channel-summarization",
+      "files": 2,
+      "bytes": 2927,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "teams-daily-digest",
+      "path": "skills/plugins/openai-curated/teams/11c74d6b/skills/teams-daily-digest",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/teams/11c74d6b/skills/teams-daily-digest",
+      "files": 2,
+      "bytes": 3184,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "teams-messages",
+      "path": "skills/plugins/openai-curated/teams/11c74d6b/skills/teams-messages",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/teams/11c74d6b/skills/teams-messages",
+      "files": 2,
+      "bytes": 3531,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "teams-notification-triage",
+      "path": "skills/plugins/openai-curated/teams/11c74d6b/skills/teams-notification-triage",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/teams/11c74d6b/skills/teams-notification-triage",
+      "files": 2,
+      "bytes": 3236,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "teams-planner-task-management",
+      "path": "skills/plugins/openai-curated/teams/11c74d6b/skills/teams-planner-task-management",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/teams/11c74d6b/skills/teams-planner-task-management",
+      "files": 2,
+      "bytes": 3303,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "teams-reply-drafting",
+      "path": "skills/plugins/openai-curated/teams/11c74d6b/skills/teams-reply-drafting",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated/teams/11c74d6b/skills/teams-reply-drafting",
+      "files": 2,
+      "bytes": 3550,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-analytics-dashboard",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-analytics-dashboard",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-analytics-dashboard",
+      "files": 5,
+      "bytes": 91565,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-business-review",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-business-review",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-business-review",
+      "files": 5,
+      "bytes": 2067674,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-design-report",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-design-report",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-design-report",
+      "files": 5,
+      "bytes": 3125437,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-experiment-analysis",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-experiment-analysis",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-experiment-analysis",
+      "files": 5,
+      "bytes": 221628,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-financial-budget",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-financial-budget",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-financial-budget",
+      "files": 5,
+      "bytes": 79065,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-investment-committee-memo",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-investment-committee-memo",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-investment-committee-memo",
+      "files": 5,
+      "bytes": 317264,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-legal-memorandum",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-legal-memorandum",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-legal-memorandum",
+      "files": 5,
+      "bytes": 659839,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-market-trends-report",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-market-trends-report",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-market-trends-report",
+      "files": 5,
+      "bytes": 1993248,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-minimal-letterhead",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-minimal-letterhead",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-minimal-letterhead",
+      "files": 5,
+      "bytes": 71614,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-operating-calendar",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-calendar",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-calendar",
+      "files": 5,
+      "bytes": 139582,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-operating-review",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-review",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-review",
+      "files": 5,
+      "bytes": 345814,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-project-kickoff",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-kickoff",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-kickoff",
+      "files": 5,
+      "bytes": 2109324,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-project-tracker",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-tracker",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-tracker",
+      "files": 5,
+      "bytes": 56842,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-sales-pipeline",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-sales-pipeline",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-sales-pipeline",
+      "files": 5,
+      "bytes": 72206,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-simple-dark-mode",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-simple-dark-mode",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-simple-dark-mode",
+      "files": 5,
+      "bytes": 3362195,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-simple-light-mode",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-simple-light-mode",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-simple-light-mode",
+      "files": 5,
+      "bytes": 1550013,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-strategy-memorandum",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-strategy-memorandum",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-strategy-memorandum",
+      "files": 5,
+      "bytes": 2704150,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-system-design",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-system-design",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-system-design",
+      "files": 5,
+      "bytes": 527081,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-team-alignment",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-team-alignment",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-team-alignment",
+      "files": 5,
+      "bytes": 7398851,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "artifact-template-three-statement-forecast",
+      "path": "skills/plugins/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-three-statement-forecast",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-three-statement-forecast",
+      "files": 5,
+      "bytes": 192264,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "maintain-space",
+      "path": "skills/plugins/openai-curated-remote/pages/0.1.26/skills/maintain-space",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/maintain-space",
+      "files": 2,
+      "bytes": 6839,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "manage-schedules",
+      "path": "skills/plugins/openai-curated-remote/pages/0.1.26/skills/manage-schedules",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/manage-schedules",
+      "files": 2,
+      "bytes": 7920,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "organize-space",
+      "path": "skills/plugins/openai-curated-remote/pages/0.1.26/skills/organize-space",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/organize-space",
+      "files": 2,
+      "bytes": 9194,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "write-page",
+      "path": "skills/plugins/openai-curated-remote/pages/0.1.26/skills/write-page",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/write-page",
+      "files": 6,
+      "bytes": 53244,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "plugin-management",
+      "path": "skills/plugins/openai-curated-remote/plugin-management/0.1.0/skills/plugin-management",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/skills/plugin-management",
+      "files": 1,
+      "bytes": 2983,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "visualize",
+      "path": "skills/plugins/openai-curated-remote/visualize/1.0.109/skills/visualize",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/visualize/1.0.109/skills/visualize",
+      "files": 44,
+      "bytes": 3964507,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "create-pet",
+      "path": "skills/plugins/openai-curated-remote/work-pets/0.1.6/skills/create-pet",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/create-pet",
+      "files": 21,
+      "bytes": 197339,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "pets",
+      "path": "skills/plugins/openai-curated-remote/work-pets/0.1.6/skills/pets",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/pets",
+      "files": 2,
+      "bytes": 3756,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "update-pet",
+      "path": "skills/plugins/openai-curated-remote/work-pets/0.1.6/skills/update-pet",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/update-pet",
+      "files": 2,
+      "bytes": 4492,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "documents",
+      "path": "skills/plugins/openai-primary-runtime/documents/26.1130.10127/skills/documents",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/documents/26.1130.10127/skills/documents",
+      "files": 84,
+      "bytes": 432219,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "pdf",
+      "path": "skills/plugins/openai-primary-runtime/pdf/26.1130.10127/skills/pdf",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/pdf/26.1130.10127/skills/pdf",
+      "files": 3,
+      "bytes": 10421,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "presentations",
+      "path": "skills/plugins/openai-primary-runtime/presentations/26.1130.10127/skills/presentations",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/presentations/26.1130.10127/skills/presentations",
+      "files": 67,
+      "bytes": 816855,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "excel-live-control",
+      "path": "skills/plugins/openai-primary-runtime/spreadsheets/26.1130.10127/skills/excel-live-control",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1130.10127/skills/excel-live-control",
+      "files": 13,
+      "bytes": 122721,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "spreadsheets",
+      "path": "skills/plugins/openai-primary-runtime/spreadsheets/26.1130.10127/skills/spreadsheets",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1130.10127/skills/spreadsheets",
+      "files": 33,
+      "bytes": 343016,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "template-creator",
+      "path": "skills/plugins/openai-primary-runtime/template-creator/26.1130.10127/skills/template-creator",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-primary-runtime/template-creator/26.1130.10127/skills/template-creator",
+      "files": 6,
+      "bytes": 71775,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    }
+  ],
+  "excluded_files": [
+    "skills/agents/3d-print-designer/MANIFEST.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/01-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/01-modelo/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/01-modelo/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/01-modelo/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/02-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/02-soporte/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/02-soporte/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/02-soporte/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/03-base/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/03-base/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/03-base/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/03-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/04-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/04-tapa/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/04-tapa/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/04-tapa/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/05-engranaje/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/05-engranaje/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/05-engranaje/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/05-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/06-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/06-organizador/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/06-organizador/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/06-organizador/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/07-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/07-hembra/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/07-hembra/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/07-hembra/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/08-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/08-macho/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/08-macho/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/08-macho/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/09-execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/09-reconstruccion/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/09-reconstruccion/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/09-reconstruccion/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/profiles/filament.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/profiles/machine.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/profiles/process.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/bambu/profiles/provenance.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/blender/execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/blender/model/figura.blend",
+    "skills/agents/3d-print-designer/examples/toolchain-001/blender/model/figura.mtl",
+    "skills/agents/3d-print-designer/examples/toolchain-001/blender/model/figura.obj",
+    "skills/agents/3d-print-designer/examples/toolchain-001/blender/model/figura.png",
+    "skills/agents/3d-print-designer/examples/toolchain-001/blender/model/figura.stl",
+    "skills/agents/3d-print-designer/examples/toolchain-001/blender/model/parameters.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/freecad/execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/freecad/model/cad-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/freecad/model/proyeccion-cad.svg",
+    "skills/agents/3d-print-designer/examples/toolchain-001/freecad/model/refaccion.FCStd",
+    "skills/agents/3d-print-designer/examples/toolchain-001/freecad/model/refaccion.step",
+    "skills/agents/3d-print-designer/examples/toolchain-001/freecad/model/refaccion.stl",
+    "skills/agents/3d-print-designer/examples/toolchain-001/freecad/user.cfg",
+    "skills/agents/3d-print-designer/examples/toolchain-001/guard-tests/geometry-only.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/guard-tests/incompatible.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/openscad/execution.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/openscad/pieza.stl",
+    "skills/agents/3d-print-designer/examples/toolchain-001/openscad/source.scad",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/execution-1.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/execution-2.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/filament.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/machine.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/plate-1/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/plate-1/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/plate-1/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/plate-2/laminado.3mf",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/plate-2/real-estimate.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/plate-2/slice-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/process.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/orca-retry/provenance.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/progress.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/self-intersections/cli.log",
+    "skills/agents/3d-print-designer/examples/toolchain-001/self-intersections/intersecting.stl",
+    "skills/agents/3d-print-designer/examples/toolchain-001/self-intersections/report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/self-intersections/validation.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/toolchain-report.first-attempt.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/toolchain-report.first-attempt.md",
+    "skills/agents/3d-print-designer/examples/toolchain-001/toolchain-report.json",
+    "skills/agents/3d-print-designer/examples/toolchain-001/toolchain-report.md",
+    "skills/agents/3d-print-designer/examples/toolchain-001/tools.json",
+    "skills/agents/3d-print-designer/reports/tool-installation/bambu-installed.json",
+    "skills/agents/3d-print-designer/reports/tool-installation/blender-installed.json",
+    "skills/agents/3d-print-designer/reports/tool-installation/freecad-installed.json",
+    "skills/agents/3d-print-designer/reports/tool-installation/openscad-installed.json",
+    "skills/agents/3d-print-designer/reports/tool-installation/orca-installed.json",
+    "skills/plugins/openai-primary-runtime/presentations/26.1130.10127/skills/presentations/container_tools/__pycache__/runtime_helpers.cpython-312.pyc"
+  ],
+  "personal_paths_replaced": [
+    "skills/agents/3d-print-designer/README.md",
+    "skills/agents/3d-print-designer/REPORTE_AMPLIADO.md",
+    "skills/agents/3d-print-designer/examples/run-004/control-tests/tools.json",
+    "skills/agents/3d-print-designer/examples/run-004/test-report.json",
+    "skills/agents/3d-print-designer/examples/run-004/test-report.original.json"
+  ]
+}

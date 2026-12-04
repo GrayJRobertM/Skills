@@ -1,0 +1,14 @@
+{
+  "project": "revision",
+  "revision": 1,
+  "created_utc": "2026-12-04T20:28:11.982191+00:00",
+  "units": "mm",
+  "parameters": {},
+  "dimensions_verified": [],
+  "dimensions_estimated": [],
+  "dimensions_inferred": [],
+  "printer": "Bambu Lab P1S",
+  "nozzle_mm": 0.4,
+  "material": "PLA",
+  "ams": false
+}

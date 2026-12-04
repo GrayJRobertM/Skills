@@ -1,0 +1,344 @@
+{
+  "generated_utc": "2026-12-04T20:28:24.239742+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "inventory": {
+    "os": "Darwin",
+    "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+    "python_executable": "/path/to/user/.local/share/codex-3d-print/venv/bin/python",
+    "tools": {
+      "openscad": {
+        "available": true,
+        "path": "/Applications/OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "version_probe": {
+          "exit_code": 0,
+          "text": "OpenSCAD version 2026.11-RC1\n"
+        },
+        "help_probe": {
+          "exit_code": 0,
+          "text": "Usage: OpenSCAD [options] file.scad\nAllowed options:\n  --export-format arg               overrides format of exported scad file when\n                                    using option '-o', arg can be any of its \n                                    supported file extensions.  For ASCII stl \n                                    export, specify 'asciistl', and for binary \n                                    stl export, specify 'binstl'.  ASCII export\n                                    is the current stl default, but binary stl \n                                    is planned as the future default so \n                                    asciistl should be explicitly specified in \n                                    scripts when needed.\n                                    \n  -o [ --o ] arg                    output specified file instead of running \n                                    the GUI. The file extension specifies the \n                                    type: stl, off, wrl, 3mf, csg, dxf, svg, \n                                    pdf, png, echo, ast, term, nef3, nefdbg, \n                                    param, pov. May be used multiple times for \n                                    different exports. Use '-' for stdout.\n                                    \n  -O [ --O ] arg                    pass settings value to the file export \n                                    using the format section/key=value, e.g \n                                    export-pdf/paper-size=a3. Use --help-export\n                                    to list all available settings.\n  -D [ --D ] arg                    var=val -pre-define variables\n  -p [ --p ] arg                    customizer parameter file\n  -P [ --P ] arg                    customizer parameter set\n  -h [ --help ]                     print this help message and exit\n  --help-export                     print list of export parameters and values \n                                    that can be set via -O\n  -v [ --version ]                  print the version\n  --info                            print information about the build process\n                                    \n  --camera arg                      camera parameters when exporting png: \n                                    =translate_x,y,z,rot_x,y,z,dist or \n                                    =eye_x,y,z,center_x,y,z\n  --autocenter                      adjust camera to look at object's center\n  --viewall                         adjust camera to fit object\n  --backend arg                     3D rendering backend to use: 'CGAL' \n                                    (old/slow) or 'Manifold' (new/fast) \n                                    [default]\n  --imgsize arg                     =width,height of exported png\n  --render arg                      for full geometry evaluation when exporting\n                                    png\n  --preview arg                     [=throwntogether] -for ThrownTogether \n                                    preview png\n  --animate arg                     export N animated frames\n  --animate-sharding arg            Parameter <shard>/<num_shards> - Divide \n                                    work into <num_shards> and only output \n                                    frames for <shard>. E.g. 2/5 only outputs \n                                    the second 1/5 of frames. Use to \n                                    parallelize work on multiple cores or \n                                    machines.\n  --view arg                        =view options: axes | crosshairs | edges | \n                                    scales\n  --projection arg                  =(o)rtho or (p)erspective when exporting \n                                    png\n  --csglimit arg                    =n -stop rendering at n CSG elements when \n                                    exporting png\n  --summary arg                     enable additional render summary and \n                                    statistics: all | cache | time | camera | \n                                    geometry | bounding-box | area\n  --summary-file arg                output summary information in JSON format \n                                    to the given file, using '-' outputs to \n                                    stdout\n  --colorscheme arg                 =colorscheme: *Cornfield | Metallic | \n                                    Sunset | Starnight | BeforeDawn | Nature | \n                                    Daylight Gem | Nocturnal Gem | DeepOcean | \n                                    Solarized | Tomorrow | Tomorrow Night | \n                                    Nord Dark | ClearSky | Nord Light | \n                                    Monotone\n                                    \n  -d [ --d ] arg                    deps_file -generate a dependency file for \n                                    make\n  -m [ --m ] arg                    make_cmd -runs make_cmd file if file is \n                                    missing\n  -q [ --quiet ]                    quiet mode (don't print anything *except* \n                                    errors)\n  --reset-window-settings           Reset GUI settings for window placement and\n                                    fonts.\n  --hardwarnings                    Stop on the first warning\n  --import-unlimit arg              =Remove specific import limitations, never \n                                    use with untrusted files: svg-use\n  --trace-depth arg                 =n, maximum number of trace messages\n  --trace-usermodule-parameters arg =true/false, configure the output of user \n                                    module parameters in a trace\n  --check-parameters arg            =true/false, configure the parameter check \n                                    for user modules and functions\n  --check-parameter-ranges arg      =true/false, configure the parameter range \n                                    check for builtin modules\n  --debug arg                       special debug info - specify 'all' or a set\n                                    of source file names\n\n"
+        },
+        "operational": true
+      },
+      "blender": {
+        "available": true,
+        "path": "/Applications/Blender.app/Contents/MacOS/Blender",
+        "version_probe": {
+          "exit_code": 0,
+          "text": "Blender 5.3.0\n\tbuild date: 2026-11-10\n\tbuild time: 01:31:21\n\tbuild commit date: 2026-11-09\n\tbuild commit time: 22:11\n\tbuild hash: 02f0899d78e3\n\tbuild branch: blender-v5.3-release\n\tbuild platform: Darwin\n\tbuild type: Release\n\tbuild c flags:  -Wall -Werror=implicit-function-declaration -Werror=return-type -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wstrict-prototypes -Wmissing-prototypes -Wunused-parameter -Wundef -Wundef-prefix -Werror=unguarded-availability-new  -mmacosx-version-min=13.0  -std=gnu11  -pipe -funsigned-char -fno-strict-aliasing -ffp-contract=off  \n\tbuild c++ flags:  -Wall -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wno-overloaded-virtual -Wno-sign-compare -Wno-invalid-offsetof -Wno-suggest-override -Wundef -Wundef-prefix -Wunused-parameter -Wmismatched-tags -Werror=unguarded-availability-new  -mmacosx-version-min=13.0 -ftemplate-depth=1024   -pipe -funsigned-char -fno-strict-aliasing -ffp-contract=off  \n\tbuild link flags: -fexceptions -framework CoreServices -framework Foundation -framework IOKit -framework AppKit -framework Cocoa -framework Carbon -framework AudioUnit -framework AudioToolbox -framework CoreAudio -framework Metal -framework QuartzCore -framework CoreImage -framework OpenGL -framework VideoToolbox -framework CoreMedia -framework CoreVideo -framework Accelerate -liconv -Xlinker -no_warn_duplicate_libraries\n\tbuild system: CMake\n"
+        },
+        "operational": true
+      },
+      "freecad": {
+        "available": true,
+        "path": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+        "version_probe": {
+          "exit_code": 0,
+          "text": "FreeCAD 26.3.0 Revision: 20261203 (Git shallow)\n"
+        },
+        "operational": true
+      },
+      "bambu": {
+        "available": true,
+        "path": "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+        "version_probe": {
+          "exit_code": 254,
+          "text": "BambuStudio-02.09.02.62:\nUsage: bambu-studio [ OPTIONS ] [ file.3mf/file.stl ... ]\n\nOPTIONS:\n --allow-mix-temp option\n                     Allow filaments with high/low temperature to be printed together\n --allow-multicolor-oneplate\n                     If enabled, the arrange will allow multiple color on one plate\n --allow-newer-file option\n                     Allow 3mf with newer version to be sliced\n --allow-rotations   If enabled, the arrange will allow rotations when place object\n --avoid-extrusion-cali-region\n                     If enabled, the arrange will avoid extrusion calibrate region when place object\n --camera-view angle Camera view angle for exporting png: 0-Iso, 1-Top_Front, 2-Left, 3-Right,\n                     10-Iso_1, 11-Iso_2, 12-Iso_3\n --check-preset      If enabled, check whether the externally loaded filament presets are compatible\n                     with the target printer\n --clone-objects \"1,3,1,10\"\n                     Clone objects in the load list\n --datadir dir       Use and store all program settings at the given directory instead of the default\n                     location.\n --debug level       Sets debug logging level. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace\n --downward-check    if enabled, check whether current machine downward compatible with the machines\n                     in the list\n --downward-settings \"machine1.json;machine2.json;...\"\n                     the machine settings list need to do downward checking\n --enable-timelapse  If enabled, this slicing will be considered using timelapse\n --estimate-mode     When enabled, automatically fill filament presets and extruder state for machine\n                     estimation after machine switch\n --import-positions positions.json\n                     Import model instance positions from a JSON file produced by arrange export\n --load-assemble-list assemble_list.json\n                     Load assemble object list from config file\n --load-custom-gcodes custom_gcode_toolchange.json\n                     Load custom gcode from json\n --load-filament-ids \"1,2,3,1\"\n                     Load filament ids for each object\n --load-filaments \"filament1.json;filament2.json;...\"\n                     Load filament settings from the specified file list\n --load-settings \"setting1.json;setting2.json\"\n                     Load process/machine settings from the specified file\n --makerlab-name name\n                     MakerLab name to generate this 3mf\n --makerlab-version version\n                     MakerLab version to generate this 3mf\n --metadata-name \"name1;name2;...\"\n                     matadata name list added into 3mf\n --metadata-value \"value1;value2;...\"\n                     matadata value list added into 3mf\n --old-to-new-filament-map \"1,2,3,5,6\"\n                     One-to-one map from old 1-based filament ids to new 1-based ids. Length equals\n                     old filament count.\n --outputdir dir     Output directory for the exported files.\n --skip-modified-gcodes option\n                     Skip the modified gcodes in 3mf from Printer or filament Presets\n --skip-objects \"3,5,10,77\"\n                     Skip some objects in this print\n --skip-useless-pick option\n                     Skip generating useless pick/top images into 3mf\n --switch-process option\n                     When switching machine, load the new machine's system process with the same\n                     layer height, and keep the values of keys listed in\n                     different_settings_to_system. Only when no process is specified; if no process\n                     matches, the original process is used\n --uptodate-filaments \"filament1.json;filament2.json;...\"\n                     load uptodate filament settings from the specified file when using uptodate\n --uptodate-settings \"setting1.json;setting2.json\"\n                     load uptodate process/machine settings from the specified file when using\n                     uptodate\n --arrange option    Arrange options: 0-disable, 1-enable, others-auto\n --assemble          Arrange the supplied models in a plate and merge them in a single model in order\n                     to perform actions once.\n --convert-unit      Convert the units of model\n --ensure-on-bed     Lift the object above the bed when it is partially below. Disabled by default\n --orient            Orient options: 0-disable, 1-enable, others-auto\n --repetitions count Repetition count of the whole model\n --rotate            Rotation angle around the Z axis in degrees.\n --rotate-x          Rotation angle around the X axis in degrees.\n --rotate-y          Rotation angle around the Y axis in degrees.\n --scale factor      Scale the model by a float factor\n --export-3mf filename.3mf\n                     Export project as 3MF.\n --export-png option Export png of plate: 0-all plates, i-plate i, others-invalid\n --export-settings settings.json\n                     Export settings to a file.\n --export-slicedata slicing_data_directory\n                     Export slicing data to a folder.\n --export-stl        Export the objects as single STL.\n --export-stls       Export the objects as multiple stls to directory\n --help, -h          Show command help.\n --info              Output the model's information.\n --load-defaultfila option\n                     Load first filament as default for those not loaded\n --load-slicedata slicing_data_directory\n                     Load cached slicing data from directory\n --min-save option   export 3mf with minimum size.\n --mstpp time        max slicing time per plate in seconds.\n --mtcpp count       max triangle count per plate for slicing.\n --no-check          Do not run any validity checks, such as gcode path conflicts check.\n --normative-check option\n                     Check the normative items.\n --pipe pipename     Send progress to pipe.\n --slice option      Slice the plates: 0-all plates, i-plate i, others-invalid\n --uptodate          Update the configs values of 3mf to latest.\n\nPrint settings priorites:\n\t1) setting values from the command line (highest priority)\n\t2) setting values loaded with --load_settings and --load_filaments\n\t3) setting values loaded from 3mf(lowest priority)\nInvalid option --version\n\nsetup params error\n"
+        },
+        "help_probe": {
+          "exit_code": 0,
+          "text": "BambuStudio-02.09.02.62:\nUsage: bambu-studio [ OPTIONS ] [ file.3mf/file.stl ... ]\n\nOPTIONS:\n --allow-mix-temp option\n                     Allow filaments with high/low temperature to be printed together\n --allow-multicolor-oneplate\n                     If enabled, the arrange will allow multiple color on one plate\n --allow-newer-file option\n                     Allow 3mf with newer version to be sliced\n --allow-rotations   If enabled, the arrange will allow rotations when place object\n --avoid-extrusion-cali-region\n                     If enabled, the arrange will avoid extrusion calibrate region when place object\n --camera-view angle Camera view angle for exporting png: 0-Iso, 1-Top_Front, 2-Left, 3-Right,\n                     10-Iso_1, 11-Iso_2, 12-Iso_3\n --check-preset      If enabled, check whether the externally loaded filament presets are compatible\n                     with the target printer\n --clone-objects \"1,3,1,10\"\n                     Clone objects in the load list\n --datadir dir       Use and store all program settings at the given directory instead of the default\n                     location.\n --debug level       Sets debug logging level. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace\n --downward-check    if enabled, check whether current machine downward compatible with the machines\n                     in the list\n --downward-settings \"machine1.json;machine2.json;...\"\n                     the machine settings list need to do downward checking\n --enable-timelapse  If enabled, this slicing will be considered using timelapse\n --estimate-mode     When enabled, automatically fill filament presets and extruder state for machine\n                     estimation after machine switch\n --import-positions positions.json\n                     Import model instance positions from a JSON file produced by arrange export\n --load-assemble-list assemble_list.json\n                     Load assemble object list from config file\n --load-custom-gcodes custom_gcode_toolchange.json\n                     Load custom gcode from json\n --load-filament-ids \"1,2,3,1\"\n                     Load filament ids for each object\n --load-filaments \"filament1.json;filament2.json;...\"\n                     Load filament settings from the specified file list\n --load-settings \"setting1.json;setting2.json\"\n                     Load process/machine settings from the specified file\n --makerlab-name name\n                     MakerLab name to generate this 3mf\n --makerlab-version version\n                     MakerLab version to generate this 3mf\n --metadata-name \"name1;name2;...\"\n                     matadata name list added into 3mf\n --metadata-value \"value1;value2;...\"\n                     matadata value list added into 3mf\n --old-to-new-filament-map \"1,2,3,5,6\"\n                     One-to-one map from old 1-based filament ids to new 1-based ids. Length equals\n                     old filament count.\n --outputdir dir     Output directory for the exported files.\n --skip-modified-gcodes option\n                     Skip the modified gcodes in 3mf from Printer or filament Presets\n --skip-objects \"3,5,10,77\"\n                     Skip some objects in this print\n --skip-useless-pick option\n                     Skip generating useless pick/top images into 3mf\n --switch-process option\n                     When switching machine, load the new machine's system process with the same\n                     layer height, and keep the values of keys listed in\n                     different_settings_to_system. Only when no process is specified; if no process\n                     matches, the original process is used\n --uptodate-filaments \"filament1.json;filament2.json;...\"\n                     load uptodate filament settings from the specified file when using uptodate\n --uptodate-settings \"setting1.json;setting2.json\"\n                     load uptodate process/machine settings from the specified file when using\n                     uptodate\n --arrange option    Arrange options: 0-disable, 1-enable, others-auto\n --assemble          Arrange the supplied models in a plate and merge them in a single model in order\n                     to perform actions once.\n --convert-unit      Convert the units of model\n --ensure-on-bed     Lift the object above the bed when it is partially below. Disabled by default\n --orient            Orient options: 0-disable, 1-enable, others-auto\n --repetitions count Repetition count of the whole model\n --rotate            Rotation angle around the Z axis in degrees.\n --rotate-x          Rotation angle around the X axis in degrees.\n --rotate-y          Rotation angle around the Y axis in degrees.\n --scale factor      Scale the model by a float factor\n --export-3mf filename.3mf\n                     Export project as 3MF.\n --export-png option Export png of plate: 0-all plates, i-plate i, others-invalid\n --export-settings settings.json\n                     Export settings to a file.\n --export-slicedata slicing_data_directory\n                     Export slicing data to a folder.\n --export-stl        Export the objects as single STL.\n --export-stls       Export the objects as multiple stls to directory\n --help, -h          Show command help.\n --info              Output the model's information.\n --load-defaultfila option\n                     Load first filament as default for those not loaded\n --load-slicedata slicing_data_directory\n                     Load cached slicing data from directory\n --min-save option   export 3mf with minimum size.\n --mstpp time        max slicing time per plate in seconds.\n --mtcpp count       max triangle count per plate for slicing.\n --no-check          Do not run any validity checks, such as gcode path conflicts check.\n --normative-check option\n                     Check the normative items.\n --pipe pipename     Send progress to pipe.\n --slice option      Slice the plates: 0-all plates, i-plate i, others-invalid\n --uptodate          Update the configs values of 3mf to latest.\n\nPrint settings priorites:\n\t1) setting values from the command line (highest priority)\n\t2) setting values loaded with --load_settings and --load_filaments\n\t3) setting values loaded from 3mf(lowest priority)\n"
+        },
+        "operational": true
+      },
+      "orca": {
+        "available": true,
+        "path": "/Applications/OrcaSlicer.app/Contents/MacOS/OrcaSlicer",
+        "version_probe": {
+          "exit_code": 254,
+          "text": "OrcaSlicer-2.5.3:\nUsage: orca-slicer [ OPTIONS ] [ file.3mf/file.stl ... ]\n\nOPTIONS:\n --align-to-y-axis   If enabled, Arrange will turn each object so its long side runs along the Y axis\n                     before placing it. When not given, it is on for i3 printers and off for the\n                     others, as in the GUI.\n --allow-mix-temp    Allow filaments with high/low temperature to be printed together.\n --allow-multicolor-oneplate\n                     If enabled, Arrange will allow multiple colors on one plate.\n --allow-newer-file  Allow 3MF with newer version to be sliced.\n --allow-rotations   If enabled, Arrange will allow rotation when placing objects.\n --avoid-extrusion-cali-region\n                     If enabled, Arrange will avoid extrusion calibrate region when placing objects.\n --clone-objects \"1,3,1,10\"\n                     Clone objects in the load list.\n --datadir           Load and store settings at the given directory. This is useful for maintaining\n                     different profiles or including configurations from a network storage.\n --debug level       Sets debug logging level. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace\n --downward-check    If enabled, check whether current machine downward compatible with the machines\n                     in the list.\n --downward-settings \"machine1.json;machine2.json;...\"\n                     The machine settings list needs to do downward checking.\n --enable-timelapse  If enabled, this slicing will be considered using timelapse.\n --export-statistics Write the statistics of each sliced plate as JSON, as plate_N.statistics.json\n                     next to its G-code in the output directory and inside the 3MF of --export-3mf:\n                     print time, filament and feature totals, and the same per layer and per object.\n --load-assemble-list assemble_list.json\n                     Load assemble object list from config file.\n --load-custom-gcodes custom_gcode_toolchange.json\n                     Load custom G-code from json.\n --load-filament-ids \"1,2,3,1\"\n                     Load filament IDs for each object.\n --load-filaments \"filament1.json;filament2.json;...\"\n                     Load filament settings from the specified file list.\n --load-settings \"setting1.json;setting2.json\"\n                     Load process/machine settings from the specified file.\n --logfile file      Redirects debug logging to file.\n --makerlab-name name\n                     MakerLab name to generate this 3MF.\n --makerlab-version version\n                     MakerLab version to generate this 3MF.\n --metadata-name \"name1;name2;...\"\n                     Metadata name list added into 3MF.\n --metadata-value \"value1;value2;...\"\n                     Metadata value list added into 3MF.\n --outputdir dir     This is the output directory for exported files.\n --skip-modified-gcodes\n                     Skip the modified G-code in 3MF from printer or filament presets.\n --skip-objects \"3,5,10,77\"\n                     Skip some objects in this print.\n --uptodate-filaments \"filament1.json;filament2.json;...\"\n                     Load uptodate filament settings from the specified file when using uptodate.\n --uptodate-settings \"setting1.json;setting2.json\"\n                     load up-to-date process/machine settings from the specified file when using\n                     up-to-date\n --arrange option    Arrange options: 0-disable, 1-enable, others-auto\n --assemble          Arrange the supplied models in a plate and merge them in a single model in order\n                     to perform actions once.\n --convert-unit      Convert the units of model.\n --ensure-on-bed     Lift the object above the bed when it is partially below. Disabled by default.\n --ground-face-normal NX,NY,NZ\n                     Lay each object on the convex hull face whose outward normal is closest to the\n                     direction NX,NY,NZ and drop it onto the bed. The direction is in object\n                     coordinates, which include the rotations given before this option and match the\n                     plate axes unless the input file rotates the object. For example, 1,0,0 stands\n                     the object on its +X side. --orient 1 runs after all transforms and replaces the\n                     orientation.\n --ground-face-point X,Y,Z\n                     Lay each object on the convex hull face that contains the point X,Y,Z and drop\n                     it onto the bed. The point is in object coordinates, which include the rotations\n                     given before this option; --inspect-mesh reports face centers in them. Objects\n                     without such a face are left as they are, and the run fails if no object has\n                     one. --orient 1 runs after all transforms and replaces the orientation.\n --ground-largest-face\n                     Lay each object on the largest face of its convex hull and drop it onto the bed.\n                     Of equally large faces, the one already facing down is kept. Objects without a\n                     face large enough to rest on are left as they are. Transforms run in\n                     command-line order, so rotations given before this option are respected.\n                     --orient 1 runs after all transforms and replaces the orientation.\n --orient            Orient options: 0-disable, 1-enable, others-auto\n --repair            Repair the meshes of the models as Fix Model does: close holes and cracks,\n                     orient them outward and remove self-intersections.\n --repetitions count Repetition count of the whole model.\n --rotate            Rotation angle around the Z axis in degrees.\n --rotate-x          Rotation angle around the X axis in degrees.\n --rotate-y          Rotation angle around the Y axis in degrees.\n --scale factor      Scale the model by a float factor.\n --export-3mf filename.3mf\n                     This exports the project as a 3MF file.\n --export-settings settings.json\n                     This exports settings to a file. Use - to write them to stdout.\n --export-slicedata slicing_data_directory\n                     Export slicing data to a folder\n --export-stl        Export the objects as single STL.\n --export-stls       Export the objects as multiple STLs to directory.\n --help, -h          This shows command help.\n --info              This outputs the model’s information.\n --inspect-mesh      Print a JSON summary of each loaded object to stdout, then exit: its bounding\n                     boxes and the convex hull faces it can be laid on, with their normals, areas and\n                     centers. These are the faces the --ground-* options choose from.\n                     Machine-readable alternative to --info.\n --inspect-paint     Print a structured JSON summary of every painted layer (supports, seam, MMU\n                     color, fuzzy-skin) already stored on the loaded model — per-state facet count,\n                     surface area, and mesh-local bounding box — then exit. Machine-readable\n                     alternative to opening the paint gizmos in the GUI.\n --load-defaultfila  Load first filament as default for those not loaded.\n --load-slicedata slicing_data_directory\n                     Load cached slicing data from directory.\n --min-save          Export 3MF with minimum size.\n --mstpp time        max slicing time per plate in seconds\n --mtcpp count       max triangle count per plate for slicing\n --no-check          Do not run any validity checks, such as G-code path conflicts check.\n --normative-check   Check the normative items.\n --pipe pipename     Send progress to pipe.\n --slice option      Slice the plates: 0-all plates, i-plate i, others-invalid\n --strict            Exit non-zero when slicing raises a non-critical warning that is otherwise only\n                     logged, such as a model that needs support while support is disabled. Use this\n                     in CI or scripted pipelines that should never ship a subtly broken slice. Each\n                     such warning is also listed with a stable class in the `warnings` array of\n                     result.json, which is written on Linux only. Cannot be combined with --no-check,\n                     which skips the support check.\n --uptodate          Update the config values of 3MF to latest.\n\nPrint setting priorities:\n\t1) setting values from the command line (highest priority)\n\t2) setting values loaded with --load-settings and --load-filaments\n\t3) setting values loaded from 3mf(lowest priority)\nInvalid option --version\n\nsetup params error\n"
+        },
+        "help_probe": {
+          "exit_code": 0,
+          "text": "OrcaSlicer-2.5.3:\nUsage: orca-slicer [ OPTIONS ] [ file.3mf/file.stl ... ]\n\nOPTIONS:\n --align-to-y-axis   If enabled, Arrange will turn each object so its long side runs along the Y axis\n                     before placing it. When not given, it is on for i3 printers and off for the\n                     others, as in the GUI.\n --allow-mix-temp    Allow filaments with high/low temperature to be printed together.\n --allow-multicolor-oneplate\n                     If enabled, Arrange will allow multiple colors on one plate.\n --allow-newer-file  Allow 3MF with newer version to be sliced.\n --allow-rotations   If enabled, Arrange will allow rotation when placing objects.\n --avoid-extrusion-cali-region\n                     If enabled, Arrange will avoid extrusion calibrate region when placing objects.\n --clone-objects \"1,3,1,10\"\n                     Clone objects in the load list.\n --datadir           Load and store settings at the given directory. This is useful for maintaining\n                     different profiles or including configurations from a network storage.\n --debug level       Sets debug logging level. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace\n --downward-check    If enabled, check whether current machine downward compatible with the machines\n                     in the list.\n --downward-settings \"machine1.json;machine2.json;...\"\n                     The machine settings list needs to do downward checking.\n --enable-timelapse  If enabled, this slicing will be considered using timelapse.\n --export-statistics Write the statistics of each sliced plate as JSON, as plate_N.statistics.json\n                     next to its G-code in the output directory and inside the 3MF of --export-3mf:\n                     print time, filament and feature totals, and the same per layer and per object.\n --load-assemble-list assemble_list.json\n                     Load assemble object list from config file.\n --load-custom-gcodes custom_gcode_toolchange.json\n                     Load custom G-code from json.\n --load-filament-ids \"1,2,3,1\"\n                     Load filament IDs for each object.\n --load-filaments \"filament1.json;filament2.json;...\"\n                     Load filament settings from the specified file list.\n --load-settings \"setting1.json;setting2.json\"\n                     Load process/machine settings from the specified file.\n --logfile file      Redirects debug logging to file.\n --makerlab-name name\n                     MakerLab name to generate this 3MF.\n --makerlab-version version\n                     MakerLab version to generate this 3MF.\n --metadata-name \"name1;name2;...\"\n                     Metadata name list added into 3MF.\n --metadata-value \"value1;value2;...\"\n                     Metadata value list added into 3MF.\n --outputdir dir     This is the output directory for exported files.\n --skip-modified-gcodes\n                     Skip the modified G-code in 3MF from printer or filament presets.\n --skip-objects \"3,5,10,77\"\n                     Skip some objects in this print.\n --uptodate-filaments \"filament1.json;filament2.json;...\"\n                     Load uptodate filament settings from the specified file when using uptodate.\n --uptodate-settings \"setting1.json;setting2.json\"\n                     load up-to-date process/machine settings from the specified file when using\n                     up-to-date\n --arrange option    Arrange options: 0-disable, 1-enable, others-auto\n --assemble          Arrange the supplied models in a plate and merge them in a single model in order\n                     to perform actions once.\n --convert-unit      Convert the units of model.\n --ensure-on-bed     Lift the object above the bed when it is partially below. Disabled by default.\n --ground-face-normal NX,NY,NZ\n                     Lay each object on the convex hull face whose outward normal is closest to the\n                     direction NX,NY,NZ and drop it onto the bed. The direction is in object\n                     coordinates, which include the rotations given before this option and match the\n                     plate axes unless the input file rotates the object. For example, 1,0,0 stands\n                     the object on its +X side. --orient 1 runs after all transforms and replaces the\n                     orientation.\n --ground-face-point X,Y,Z\n                     Lay each object on the convex hull face that contains the point X,Y,Z and drop\n                     it onto the bed. The point is in object coordinates, which include the rotations\n                     given before this option; --inspect-mesh reports face centers in them. Objects\n                     without such a face are left as they are, and the run fails if no object has\n                     one. --orient 1 runs after all transforms and replaces the orientation.\n --ground-largest-face\n                     Lay each object on the largest face of its convex hull and drop it onto the bed.\n                     Of equally large faces, the one already facing down is kept. Objects without a\n                     face large enough to rest on are left as they are. Transforms run in\n                     command-line order, so rotations given before this option are respected.\n                     --orient 1 runs after all transforms and replaces the orientation.\n --orient            Orient options: 0-disable, 1-enable, others-auto\n --repair            Repair the meshes of the models as Fix Model does: close holes and cracks,\n                     orient them outward and remove self-intersections.\n --repetitions count Repetition count of the whole model.\n --rotate            Rotation angle around the Z axis in degrees.\n --rotate-x          Rotation angle around the X axis in degrees.\n --rotate-y          Rotation angle around the Y axis in degrees.\n --scale factor      Scale the model by a float factor.\n --export-3mf filename.3mf\n                     This exports the project as a 3MF file.\n --export-settings settings.json\n                     This exports settings to a file. Use - to write them to stdout.\n --export-slicedata slicing_data_directory\n                     Export slicing data to a folder\n --export-stl        Export the objects as single STL.\n --export-stls       Export the objects as multiple STLs to directory.\n --help, -h          This shows command help.\n --info              This outputs the model’s information.\n --inspect-mesh      Print a JSON summary of each loaded object to stdout, then exit: its bounding\n                     boxes and the convex hull faces it can be laid on, with their normals, areas and\n                     centers. These are the faces the --ground-* options choose from.\n                     Machine-readable alternative to --info.\n --inspect-paint     Print a structured JSON summary of every painted layer (supports, seam, MMU\n                     color, fuzzy-skin) already stored on the loaded model — per-state facet count,\n                     surface area, and mesh-local bounding box — then exit. Machine-readable\n                     alternative to opening the paint gizmos in the GUI.\n --load-defaultfila  Load first filament as default for those not loaded.\n --load-slicedata slicing_data_directory\n                     Load cached slicing data from directory.\n --min-save          Export 3MF with minimum size.\n --mstpp time        max slicing time per plate in seconds\n --mtcpp count       max triangle count per plate for slicing\n --no-check          Do not run any validity checks, such as G-code path conflicts check.\n --normative-check   Check the normative items.\n --pipe pipename     Send progress to pipe.\n --slice option      Slice the plates: 0-all plates, i-plate i, others-invalid\n --strict            Exit non-zero when slicing raises a non-critical warning that is otherwise only\n                     logged, such as a model that needs support while support is disabled. Use this\n                     in CI or scripted pipelines that should never ship a subtly broken slice. Each\n                     such warning is also listed with a stable class in the `warnings` array of\n                     result.json, which is written on Linux only. Cannot be combined with --no-check,\n                     which skips the support check.\n --uptodate          Update the config values of 3MF to latest.\n\nPrint setting priorities:\n\t1) setting values from the command line (highest priority)\n\t2) setting values loaded with --load-settings and --load-filaments\n\t3) setting values loaded from 3mf(lowest priority)\n"
+        },
+        "operational": true
+      }
+    },
+    "modules": {
+      "numpy": {
+        "available": true,
+        "version": "2.5.5"
+      },
+      "trimesh": {
+        "available": true,
+        "version": "5.2.2"
+      },
+      "matplotlib": {
+        "available": true,
+        "version": "3.11.2"
+      },
+      "PIL": {
+        "available": true,
+        "version": "13.0.0"
+      },
+      "cv2": {
+        "available": true,
+        "version": "5.1.0.95"
+      },
+      "cadquery": {
+        "available": true,
+        "version": "2.8.0"
+      },
+      "rtree": {
+        "available": true,
+        "version": "1.4.1"
+      },
+      "pymeshlab": {
+        "available": true,
+        "version": "2025.7.post1"
+      }
+    }
+  },
+  "cases": [
+    {
+      "name": "01_cubo_20mm",
+      "status": "passed",
+      "seconds": 7.802,
+      "details": {
+        "project": "/private/tmp/codex-3d-functional-final/cube/rev-001",
+        "parts": [
+          {
+            "name": "modelo",
+            "brep_valid": true,
+            "volume_mm3": 7999.999999999998,
+            "extents_mm": [
+              20.000000200000002,
+              20.000000200000002,
+              20.000000200000002
+            ]
+          }
+        ],
+        "not_run": [
+          "dedicated_self_intersections",
+          "real_slicing",
+          "physical_fit"
+        ]
+      }
+    },
+    {
+      "name": "02_soporte_L_perforado",
+      "status": "passed",
+      "seconds": 3.891,
+      "details": {
+        "project": "/private/tmp/codex-3d-functional-final/bracket/rev-001",
+        "parts": [
+          {
+            "name": "soporte",
+            "brep_valid": true,
+            "volume_mm3": 8645.84073464102,
+            "extents_mm": [
+              40.00000020000002,
+              30.00077724499797,
+              30.00077724499797
+            ]
+          }
+        ],
+        "not_run": [
+          "dedicated_self_intersections",
+          "real_slicing",
+          "physical_fit"
+        ]
+      }
+    },
+    {
+      "name": "03_gabinete_con_tapa",
+      "status": "passed",
+      "seconds": 5.276,
+      "details": {
+        "project": "/private/tmp/codex-3d-functional-final/enclosure/rev-001",
+        "parts": [
+          {
+            "name": "base",
+            "brep_valid": true,
+            "volume_mm3": 13632.0,
+            "extents_mm": [
+              60.00000020000001,
+              40.00000020000001,
+              25.000000200000006
+            ]
+          },
+          {
+            "name": "tapa",
+            "brep_valid": true,
+            "volume_mm3": 5841.600000000001,
+            "extents_mm": [
+              60.00000020000002,
+              40.00000020000002,
+              5.000000200000005
+            ]
+          }
+        ],
+        "not_run": [
+          "dedicated_self_intersections",
+          "real_slicing",
+          "physical_fit"
+        ]
+      }
+    },
+    {
+      "name": "04_engranaje_evolvente",
+      "status": "passed",
+      "seconds": 4.99,
+      "details": {
+        "project": "/private/tmp/codex-3d-functional-final/gear/rev-001",
+        "parts": [
+          {
+            "name": "engranaje",
+            "brep_valid": true,
+            "volume_mm3": 7176.538984914812,
+            "extents_mm": [
+              43.98139031223915,
+              43.98139031223915,
+              6.001554289995919
+            ]
+          }
+        ],
+        "not_run": [
+          "dedicated_self_intersections",
+          "real_slicing",
+          "physical_fit"
+        ]
+      }
+    },
+    {
+      "name": "05_organizador_cables",
+      "status": "passed",
+      "seconds": 4.042,
+      "details": {
+        "project": "/private/tmp/codex-3d-functional-final/cable/rev-001",
+        "parts": [
+          {
+            "name": "organizador",
+            "brep_valid": true,
+            "volume_mm3": 9989.481933207586,
+            "extents_mm": [
+              60.000000200000024,
+              16.001551055976943,
+              12.00000020000002
+            ]
+          }
+        ],
+        "not_run": [
+          "dedicated_self_intersections",
+          "real_slicing",
+          "physical_fit"
+        ]
+      }
+    },
+    {
+      "name": "06_ensamble_holgura_configurable",
+      "status": "passed",
+      "seconds": 4.087,
+      "details": {
+        "project": "/private/tmp/codex-3d-functional-final/assembly/rev-001",
+        "parts": [
+          {
+            "name": "macho",
+            "brep_valid": true,
+            "volume_mm3": 6061.59289474462,
+            "extents_mm": [
+              24.000000200000006,
+              24.000000200000006,
+              16.001243471996737
+            ]
+          },
+          {
+            "name": "hembra",
+            "brep_valid": true,
+            "volume_mm3": 5370.744103849609,
+            "extents_mm": [
+              24.000000200000006,
+              24.000000200000006,
+              10.001367799196409
+            ]
+          }
+        ],
+        "not_run": [
+          "dedicated_self_intersections",
+          "real_slicing",
+          "physical_fit"
+        ]
+      }
+    },
+    {
+      "name": "07_reconstruccion_desde_imagen_con_escala",
+      "status": "passed",
+      "seconds": 7.651,
+      "details": {
+        "source": "synthetic_scaled_image",
+        "measured_extents_mm": [
+          40.0,
+          20.0,
+          3.0
+        ],
+        "limits": "No probada con fotografía física ni perspectiva"
+      }
+    },
+    {
+      "name": "08_deteccion_y_reparacion_mallas",
+      "status": "passed",
+      "seconds": 2.414,
+      "details": {
+        "detected": [
+          "open_boundary",
+          "inverted_normals",
+          "duplicate_faces",
+          "degenerate_faces",
+          "disconnected_components"
+        ],
+        "original_preserved": true
+      }
+    },
+    {
+      "name": "09_volumen_P1S_excedido",
+      "status": "passed",
+      "seconds": 0.603,
+      "details": {
+        "extents_mm": [
+          300.0,
+          20.0,
+          20.0
+        ],
+        "bed_fit": "failed as expected"
+      }
+    },
+    {
+      "name": "10_controles_seguridad_y_CLI",
+      "status": "passed",
+      "seconds": 26.048,
+      "details": {
+        "checked": [
+          "revision_preservation",
+          "path_traversal_rejected",
+          "overwrite_rejected",
+          "mesh_to_fake_step_rejected",
+          "3mf_roundtrip",
+          "stp_export",
+          "obj_import",
+          "gcode_metadata_only",
+          "CLI_help"
+        ]
+      }
+    }
+  ],
+  "passed": 10,
+  "failed": 0,
+  "not_run": [
+    "Blender/FreeCAD/OpenSCAD absent",
+    "Bambu Studio/OrcaSlicer absent",
+    "physical printing",
+    "multi-view photogrammetry",
+    "dedicated self-intersection test",
+    "full manufacturing drawings with feature annotations"
+  ]
+}

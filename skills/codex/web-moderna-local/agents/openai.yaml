@@ -1,0 +1,3 @@
+interface:
+  display_name: "Web moderna local"
+  short_description: "Guías web locales sin telemetría ni npm"

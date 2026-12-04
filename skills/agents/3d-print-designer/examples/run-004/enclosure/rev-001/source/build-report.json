@@ -1,0 +1,36 @@
+{
+  "engine": "cadquery",
+  "kind": "enclosure",
+  "parameters": {
+    "width": 60,
+    "depth": 40,
+    "height": 25,
+    "wall": 2,
+    "clearance": 0.3,
+    "lid_thickness": 2,
+    "lip_height": 3
+  },
+  "parts": [
+    {
+      "name": "base",
+      "brep_valid": true,
+      "volume_mm3": 13632.0,
+      "extents_mm": [
+        60.00000020000001,
+        40.00000020000001,
+        25.000000200000006
+      ]
+    },
+    {
+      "name": "tapa",
+      "brep_valid": true,
+      "volume_mm3": 5841.600000000001,
+      "extents_mm": [
+        60.00000020000002,
+        40.00000020000002,
+        5.000000200000005
+      ]
+    }
+  ],
+  "notes": "Piezas exportadas individualmente en origen; no es una cama ni AMS configurado"
+}

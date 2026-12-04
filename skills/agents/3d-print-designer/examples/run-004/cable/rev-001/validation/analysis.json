@@ -1,0 +1,52 @@
+{
+  "overhang_area_mm2": 0.0,
+  "overhang_angle_deg": 45,
+  "orientation_axis_permutations_fitting_nominal_bed": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "orientation_recommendation": "Revisar apoyos y cargas; candidatos geométricos no son óptimos certificados",
+  "sampled_wall_thickness": {
+    "status": "passed",
+    "min_sampled_mm": 2.504601654135111,
+    "samples_hit": 256,
+    "samples_attempted": 256,
+    "limit": "Distancia local en dirección normal; no es el mínimo global de paredes"
+  },
+  "bridges": {
+    "status": "not_run",
+    "reason": "Requiere laminado/capas"
+  },
+  "strength": {
+    "status": "not_run",
+    "reason": "Requiere cargas, material, orientación y pruebas"
+  }
+}

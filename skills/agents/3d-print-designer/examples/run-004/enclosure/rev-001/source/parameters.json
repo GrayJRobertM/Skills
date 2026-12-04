@@ -1,0 +1,9 @@
+{
+  "width": 60,
+  "depth": 40,
+  "height": 25,
+  "wall": 2,
+  "clearance": 0.3,
+  "lid_thickness": 2,
+  "lip_height": 3
+}

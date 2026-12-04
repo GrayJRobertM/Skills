@@ -1,0 +1,35 @@
+{
+  "engine": "cadquery",
+  "kind": "assembly",
+  "parameters": {
+    "width": 24,
+    "depth": 24,
+    "height": 10,
+    "pin_diameter": 8,
+    "pin_height": 6,
+    "clearance": 0.4
+  },
+  "parts": [
+    {
+      "name": "macho",
+      "brep_valid": true,
+      "volume_mm3": 6061.59289474462,
+      "extents_mm": [
+        24.000000200000006,
+        24.000000200000006,
+        16.001243471996737
+      ]
+    },
+    {
+      "name": "hembra",
+      "brep_valid": true,
+      "volume_mm3": 5370.744103849609,
+      "extents_mm": [
+        24.000000200000006,
+        24.000000200000006,
+        10.001367799196409
+      ]
+    }
+  ],
+  "notes": "Piezas exportadas individualmente en origen; no es una cama ni AMS configurado"
+}

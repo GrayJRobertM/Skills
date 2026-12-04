@@ -1,0 +1,72 @@
+{
+  "repository": "OrcaSlicer/OrcaSlicer",
+  "release": "v2.5.3",
+  "commit": "40c05129f566f3aef354ef4f9a6b3761fc678365",
+  "files": {
+    "machine/Bambu Lab P1S 0.4 nozzle.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle.json",
+      "sha256": "490a6dc47e4f4ce031fb2e0e75e341087f924b838932af6bee651840a0e5aa50"
+    },
+    "machine/fdm_bbl_3dp_001_common.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/fdm_bbl_3dp_001_common.json",
+      "sha256": "982c81d5f93762970befc453bb99352b6dbeb4c8b88dd5ae271eb7fa416fe5b0"
+    },
+    "machine/fdm_machine_common.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/fdm_machine_common.json",
+      "sha256": "cee021d6dbf12c2bf0bc6e2394cb4f0fa37af78296930cc753498f7ad3341a4a"
+    },
+    "machine/Bambu Lab P1S 0.4 nozzle template machine_start_gcode.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle%20template%20machine_start_gcode.json",
+      "sha256": "d32d0b8278aa93f41449f242b05c948ee895490559b4aa5a5bfae16461662988"
+    },
+    "machine/Bambu Lab P1S 0.4 nozzle template machine_end_gcode.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle%20template%20machine_end_gcode.json",
+      "sha256": "cd8fc01fdbffa3c8414202b27df56793dcd98fa96a14c8503cc1262ee050127c"
+    },
+    "machine/Bambu Lab P1S 0.4 nozzle template time_lapse_gcode.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle%20template%20time_lapse_gcode.json",
+      "sha256": "c9dc04b76a50c99c18b46d3a6a2dc79d2c8a90810ac17d3841d0aaa4bbd96fc1"
+    },
+    "machine/Bambu Lab P1S 0.4 nozzle template change_filament_gcode.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle%20template%20change_filament_gcode.json",
+      "sha256": "2c724a61ed7a7ebdaa773478c8f829e463ac38cf5d7e3962292a67eba5cadb2f"
+    },
+    "machine/Bambu Lab P1S 0.4 nozzle template layer_change_gcode.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle%20template%20layer_change_gcode.json",
+      "sha256": "fe70981a8092aa1e20d306fcce2abe7f42ab49bba71bbe7eb15ecebcb12a448b"
+    },
+    "process/0.20mm Standard @BBL X1C.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/process/0.20mm%20Standard%20%40BBL%20X1C.json",
+      "sha256": "ceef34fefdea220540a4e34ba138b71414e1a48eecc14676f51504d68271a48e"
+    },
+    "process/fdm_process_single_0.20.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/process/fdm_process_single_0.20.json",
+      "sha256": "cdda8d56d67f62a0faa892cb6efc605ebb5c745bf742f6ead4daaeb6627c182a"
+    },
+    "process/fdm_process_single_common.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/process/fdm_process_single_common.json",
+      "sha256": "05b38ac1318e465e817978b36da51754f928da0172738a20bb3a8d4a69eb4769"
+    },
+    "process/fdm_process_common.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/process/fdm_process_common.json",
+      "sha256": "25602054557e1fed37fd530e12914640c1ec33910f526dbc96deab4a016997d1"
+    },
+    "filament/Generic PLA.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/filament/Generic%20PLA.json",
+      "sha256": "d8acf4b90c1a31d89386c6553f7b01c327250d03c0735cfbfd55e65b00ab75aa"
+    },
+    "filament/Generic PLA @base.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/filament/Generic%20PLA%20%40base.json",
+      "sha256": "050dad09b9649fb0c83b4cc02df7f9bb7972e8433b68b948a9bdc8fbb0656084"
+    },
+    "filament/fdm_filament_pla.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/filament/fdm_filament_pla.json",
+      "sha256": "670d21ea6bdf1cd4b0a2bfddc743612ffd896cd6e5dbe767c25d2c4165c49a30"
+    },
+    "filament/fdm_filament_common.json": {
+      "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/40c05129f566f3aef354ef4f9a6b3761fc678365/resources/profiles/BBL/filament/fdm_filament_common.json",
+      "sha256": "8c7105b7d59a28f600c43a946f067b8b4d707b9711c0bf6b88e9166e48878548"
+    }
+  },
+  "reason": "Orca 2.5.3 instala perfiles binarios OPC; fuentes JSON oficiales de la misma versi\u00f3n para resolver perfiles localmente."
+}

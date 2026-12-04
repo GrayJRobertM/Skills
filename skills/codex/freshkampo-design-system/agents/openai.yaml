@@ -1,0 +1,4 @@
+interface:
+  display_name: "Freshkampo Design System"
+  short_description: "Aplica el sistema de diseño Freshkampo y sus temas por cultivo."
+  default_prompt: "Aplica el sistema de diseño Freshkampo al proyecto usando el tema indicado."

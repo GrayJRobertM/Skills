@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Print Designer"
+  short_description: "Diseña y valida piezas 3D para Bambu Lab P1S"
+  default_prompt: "Usa $3d-print-designer para crear un diseño paramétrico para mi Bambu Lab P1S."

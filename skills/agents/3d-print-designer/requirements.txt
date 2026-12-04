@@ -1,0 +1,13 @@
+# Python 3.12 recomendado. Versiones directas verificadas en este equipo.
+cadquery==2.8.0
+numpy==2.5.5
+trimesh==5.2.2
+matplotlib==3.11.2
+Pillow==13.0.0
+opencv-python-headless==5.1.0.95
+rtree==1.4.1
+networkx==3.7
+lxml==6.2.1
+PyYAML==6.0.4
+ezdxf==1.4.5
+pymeshlab==2025.7.post1

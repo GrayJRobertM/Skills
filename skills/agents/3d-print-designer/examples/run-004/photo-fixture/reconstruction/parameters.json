@@ -1,0 +1,35 @@
+{
+  "outer_mm": [
+    [
+      0.0,
+      -0.0
+    ],
+    [
+      0.0,
+      -20.0
+    ],
+    [
+      40.0,
+      -20.0
+    ],
+    [
+      40.0,
+      -0.0
+    ]
+  ],
+  "holes_mm": [],
+  "thickness_mm": 3.0,
+  "scale_mm_per_pixel": 0.1,
+  "dimensions_verified": {
+    "reference_mm": 40.0,
+    "thickness_mm": 3.0
+  },
+  "dimensions_estimated": {
+    "width_mm": 40.0,
+    "depth_mm": 20.0
+  },
+  "dimensions_inferred": [
+    "silueta plana, cámara perpendicular, escala coplanar, paredes verticales"
+  ],
+  "limits": "No fotogrametría. Perspectiva, distorsión, umbral y escala afectan precisión. No confirma agujeros ocultos."
+}

@@ -1,0 +1,16 @@
+{
+  "printer": "Bambu Lab P1S",
+  "nozzle_mm": 0.4,
+  "material": "PLA",
+  "nominal_bed_mm": [
+    256,
+    256,
+    256
+  ],
+  "xy_margin_mm": 5,
+  "layer_height_mm": 0.2,
+  "walls": 3,
+  "infill": 0.2,
+  "status": "recommendation_not_a_slicer_profile",
+  "orientation": "revisar según cargas y apoyos"
+}

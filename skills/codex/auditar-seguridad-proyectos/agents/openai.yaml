@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditar seguridad y recursos"
+  short_description: "Audita seguridad y optimiza recursos con evidencia"
+  default_prompt: "Usa $auditar-seguridad-proyectos para auditar este proyecto y aplicar correcciones verificables dentro del alcance autorizado."

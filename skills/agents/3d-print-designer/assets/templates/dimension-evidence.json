@@ -1,0 +1,18 @@
+{
+  "units": "mm",
+  "dimensions": [
+    {
+      "name": "width",
+      "value": 40,
+      "classification": "verified",
+      "source": "medida del usuario",
+      "uncertainty_mm": 0.1
+    },
+    {
+      "name": "symmetry",
+      "value": true,
+      "classification": "inferred",
+      "source": "referencia visual; confirmar"
+    }
+  ]
+}

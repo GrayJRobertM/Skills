@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "checks": {
+    "finite_coordinates": {
+      "status": "passed",
+      "critical": true,
+      "details": "Coordenadas finitas"
+    },
+    "watertight": {
+      "status": "failed",
+      "critical": true,
+      "details": {
+        "boundary_edges": 3
+      }
+    },
+    "edge_manifold": {
+      "status": "failed",
+      "critical": true,
+      "details": {
+        "nonmanifold_edges": 0
+      }
+    },
+    "vertex_manifold": {
+      "status": "failed",
+      "critical": true,
+      "details": {
+        "invalid_vertex_links": 3
+      }
+    },
+    "winding_consistent": {
+      "status": "passed",
+      "critical": true,
+      "details": "Consistencia topológica de orientación"
+    },
+    "positive_component_volumes": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "signed_mm3": [
+          6000.0
+        ]
+      }
+    },
+    "degenerate_faces": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "count": 0
+      }
+    },
+    "duplicate_faces": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "count": 0
+      }
+    },
+    "duplicate_vertices": {
+      "status": "passed",
+      "critical": false,
+      "details": {
+        "merged_for_analysis_only": 25,
+        "note": "STL repite vértices por diseño; no es por sí solo un defecto"
+      }
+    },
+    "components": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    "bed_fit_current_orientation": {
+      "status": "passed",
+      "critical": true,
+      "details": {
+        "extents_mm": [
+          20.0,
+          20.0,
+          20.0
+        ],
+        "usable_mm": [
+          256,
+          256,
+          256
+        ]
+      }
+    },
+    "plausible_scale": {
+      "status": "passed",
+      "critical": false,
+      "details": "Heurística: confirmar unidades y medida conocida"
+    },
+    "self_intersections": {
+      "status": "not_run",
+      "critical": true,
+      "details": "Se requiere un comprobador dedicado; manifold no descarta intersecciones"
+    },
+    "wall_thickness": {
+      "status": "not_run",
+      "critical": true,
+      "details": "Usa analyze_geometry --sample-thickness; muestreo no demuestra espesor mínimo global",
+      "target_mm": 0.8
+    }
+  },
+  "critical_failures": [
+    "watertight",
+    "edge_manifold",
+    "vertex_manifold"
+  ],
+  "status": "failed",
+  "ready_to_print": false,
+  "vertices": 8,
+  "faces": 11,
+  "bounds_mm": [
+    [
+      -10.0,
+      -10.0,
+      -10.0
+    ],
+    [
+      10.0,
+      10.0,
+      10.0
+    ]
+  ],
+  "extents_mm": [
+    20.0,
+    20.0,
+    20.0
+  ],
+  "volume_mm3": 6000.0,
+  "surface_area_mm2": 2200.0,
+  "limits": "Requiere revisar autointersecciones, espesores, orientación, tolerancias y laminado. No certifica resistencia.",
+  "source": "/private/tmp/codex-3d-functional-final/negative-geometry/abierta.stl",
+  "sha256": "a791720c71d31c94061dadf0c69e5f77f181d6ad1e81117f6ab511fd100fdd21",
+  "source_units": "mm"
+}

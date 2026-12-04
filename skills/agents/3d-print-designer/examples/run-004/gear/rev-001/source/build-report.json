@@ -1,0 +1,25 @@
+{
+  "engine": "cadquery",
+  "kind": "gear",
+  "parameters": {
+    "module": 2,
+    "teeth": 20,
+    "pressure_angle": 20,
+    "height": 6,
+    "bore_diameter": 5,
+    "backlash": 0.1
+  },
+  "parts": [
+    {
+      "name": "engranaje",
+      "brep_valid": true,
+      "volume_mm3": 7176.538984914812,
+      "extents_mm": [
+        43.98139031223915,
+        43.98139031223915,
+        6.001554289995919
+      ]
+    }
+  ],
+  "notes": "Piezas exportadas individualmente en origen; no es una cama ni AMS configurado"
+}
