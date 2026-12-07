@@ -531,6 +531,33 @@
       "files": 6,
       "bytes": 71775,
       "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "visualize",
+      "path": "skills/plugins/openai-bundled/visualize/1.0.128/skills/visualize",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-bundled/visualize/1.0.128/skills/visualize",
+      "files": 44,
+      "bytes": 3972288,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "sites",
+      "path": "skills/plugins/openai-curated-remote/sites/1.2.3/skills/sites",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/1.2.3/skills/sites",
+      "files": 127,
+      "bytes": 694901,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
+    },
+    {
+      "name": "sites-remix",
+      "path": "skills/plugins/openai-curated-remote/sites/1.2.3/skills/sites-remix",
+      "origin": "plugins",
+      "source": "~/.codex/plugins/cache/openai-curated-remote/sites/1.2.3/skills/sites-remix",
+      "files": 2,
+      "bytes": 7380,
+      "note": "Copia de cache local; no implica que el plugin este habilitado."
     }
   ],
   "excluded_files": [
@@ -629,5 +656,6 @@
     "skills/agents/3d-print-designer/examples/run-004/control-tests/tools.json",
     "skills/agents/3d-print-designer/examples/run-004/test-report.json",
     "skills/agents/3d-print-designer/examples/run-004/test-report.original.json"
-  ]
+  ],
+  "updated_at": "2026-12-07T14:15:33.514514-06:00"
 }

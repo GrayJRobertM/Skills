@@ -1,8 +1,8 @@
 # Skills
 
-Respaldo de las skills presentes en la instalacion local de Codex al 4 de diciembre de 2026.
+Respaldo de las skills presentes en la instalacion local de Codex actualizado al 7 de diciembre de 2026.
 
-Total: **59 carpetas de skills**, incluyendo versiones conservadas en la cache de plugins.
+Total: **62 carpetas de skills**, incluyendo versiones conservadas en la cache de plugins.
 
 ## Estructura
 
@@ -87,3 +87,6 @@ Cada skill conserva sus avisos y licencias disponibles. Este respaldo no concede
 | excel-live-control | plugins | [skills/plugins/openai-primary-runtime/spreadsheets/26.1130.10127/skills/excel-live-control](skills/plugins/openai-primary-runtime/spreadsheets/26.1130.10127/skills/excel-live-control/SKILL.md) |
 | spreadsheets | plugins | [skills/plugins/openai-primary-runtime/spreadsheets/26.1130.10127/skills/spreadsheets](skills/plugins/openai-primary-runtime/spreadsheets/26.1130.10127/skills/spreadsheets/SKILL.md) |
 | template-creator | plugins | [skills/plugins/openai-primary-runtime/template-creator/26.1130.10127/skills/template-creator](skills/plugins/openai-primary-runtime/template-creator/26.1130.10127/skills/template-creator/SKILL.md) |
+| visualize | plugins | [skills/plugins/openai-bundled/visualize/1.0.128/skills/visualize](skills/plugins/openai-bundled/visualize/1.0.128/skills/visualize/SKILL.md) |
+| sites | plugins | [skills/plugins/openai-curated-remote/sites/1.2.3/skills/sites](skills/plugins/openai-curated-remote/sites/1.2.3/skills/sites/SKILL.md) |
+| sites-remix | plugins | [skills/plugins/openai-curated-remote/sites/1.2.3/skills/sites-remix](skills/plugins/openai-curated-remote/sites/1.2.3/skills/sites-remix/SKILL.md) |
